@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23 04:00">
+<yml_catalog date="2026-12-24 04:00">
   <shop>
     <name>AbsoluteRealty</name>
     <company>Absolute Realty Advisors</company>
@@ -66,7 +66,7 @@
       </offer>
       <offer id="549" available="true">
         <url>https://rublevka-road.ru/id549</url>
-        <price>72830912</price>
+        <price>72451808</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/11/1711370409831_8413.jpg</picture>
@@ -91,7 +91,7 @@
       </offer>
       <offer id="646" available="true">
         <url>https://rublevka-road.ru/id646</url>
-        <price>2069060000</price>
+        <price>2058290000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/30/3a/303a8bb069ff5b3a4075e68227f3d4dc.jpg</picture>
@@ -141,7 +141,7 @@
       </offer>
       <offer id="1932" available="true">
         <url>https://rublevka-road.ru/id1932</url>
-        <price>198629760</price>
+        <price>197595840</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/38/e2/38e22a11882063776c8349b37c486544.jpg</picture>
@@ -170,7 +170,7 @@
       </offer>
       <offer id="1958" available="true">
         <url>https://rublevka-road.ru/id1958</url>
-        <price>314497120</price>
+        <price>312860080</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/51/15/5115ea4c6bacfebb231aa71af70c50f5.jpg</picture>
@@ -218,7 +218,7 @@
       </offer>
       <offer id="3877" available="true">
         <url>https://rublevka-road.ru/id3877</url>
-        <price>57933680</price>
+        <price>57632120</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/70/bc/70bcf18eec0f3fa6713b403f456ef7dd.jpg</picture>
@@ -244,7 +244,7 @@
       </offer>
       <offer id="4026" available="true">
         <url>https://rublevka-road.ru/id4026</url>
-        <price>223458480</price>
+        <price>222295320</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/32/37/32374.jpg</picture>
@@ -399,7 +399,7 @@
       </offer>
       <offer id="6351" available="true">
         <url>https://rublevka-road.ru/id6351</url>
-        <price>744861600</price>
+        <price>740984400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/36/de/36deb92c6700ba5a536d3a0f915f5ae2.jpg</picture>
@@ -428,7 +428,7 @@
       </offer>
       <offer id="6813" available="true">
         <url>https://rublevka-road.ru/id6813</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/76/d7/76d75ce9d11c958b0fab4038fbfdeb6e.jpg</picture>
@@ -554,7 +554,7 @@
       </offer>
       <offer id="9087" available="true">
         <url>https://rublevka-road.ru/id9087</url>
-        <price>99314880</price>
+        <price>98797920</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/90/87/9087-16223981295.jpg</picture>
@@ -606,7 +606,7 @@
       </offer>
       <offer id="9327" available="true">
         <url>https://rublevka-road.ru/id9327</url>
-        <price>99314880</price>
+        <price>98797920</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <picture>https://rublevka-road.ru/file/image/19/17/19177.jpg</picture>
@@ -626,7 +626,7 @@
       </offer>
       <offer id="9432" available="true">
         <url>https://rublevka-road.ru/id9432</url>
-        <price>1738010400</price>
+        <price>1728963600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/f6/66/f66615502738a2d47297d62e8b6b006b.jpg</picture>
@@ -701,7 +701,7 @@
       </offer>
       <offer id="9630" available="true">
         <url>https://rublevka-road.ru/id9630</url>
-        <price>744861600</price>
+        <price>740984400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/2c/fb/2cfb16cfaeb6904c1ba0f4618412eacc.jpg</picture>
@@ -801,7 +801,7 @@
       </offer>
       <offer id="10295" available="true">
         <url>https://rublevka-road.ru/id10295</url>
-        <price>240010960</price>
+        <price>238761640</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/b1/fd/b1fde955cb61ee8a3679a9cde501c4e9.jpg</picture>
@@ -850,7 +850,7 @@
       </offer>
       <offer id="10951" available="true">
         <url>https://rublevka-road.ru/id10951</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/11/63/11635.jpg</picture>
@@ -893,7 +893,7 @@
       </offer>
       <offer id="13484" available="true">
         <url>https://rublevka-road.ru/id13484</url>
-        <price>283563840</price>
+        <price>281640000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/12/29/12297.jpg</picture>
@@ -921,7 +921,7 @@
       </offer>
       <offer id="13635" available="true">
         <url>https://rublevka-road.ru/id13635</url>
-        <price>595889280</price>
+        <price>592787520</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/38/ab/38ab753dee5933c56e997c1f6f85a4f6.jpg</picture>
@@ -947,7 +947,7 @@
       </offer>
       <offer id="15436" available="true">
         <url>https://rublevka-road.ru/id15436</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/12/65/12658.jpg</picture>
@@ -974,7 +974,7 @@
       </offer>
       <offer id="15455" available="true">
         <url>https://rublevka-road.ru/id15455</url>
-        <price>248287200</price>
+        <price>246994800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/15/45/15455-161488859515.jpg</picture>
@@ -1121,7 +1121,7 @@
       </offer>
       <offer id="17720" available="true">
         <url>https://rublevka-road.ru/id17720</url>
-        <price>240010960</price>
+        <price>238761640</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/41/17419.jpg</picture>
@@ -1148,7 +1148,7 @@
       </offer>
       <offer id="17724" available="true">
         <url>https://rublevka-road.ru/id17724</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/43/17436.jpg</picture>
@@ -1244,7 +1244,7 @@
       </offer>
       <offer id="19991" available="true">
         <url>https://rublevka-road.ru/id19991</url>
-        <price>132419840</price>
+        <price>131730560</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/25/31/25313.jpg</picture>
@@ -1318,7 +1318,7 @@
       </offer>
       <offer id="21189" available="true">
         <url>https://rublevka-road.ru/id21189</url>
-        <price>190353520</price>
+        <price>189362680</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/12/67/12670.jpg</picture>
@@ -1343,7 +1343,7 @@
       </offer>
       <offer id="21321" available="true">
         <url>https://rublevka-road.ru/id21321</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/21/32/21321-161113417010.jpg</picture>
@@ -1410,7 +1410,7 @@
       </offer>
       <offer id="23743" available="true">
         <url>https://rublevka-road.ru/id23743</url>
-        <price>74486160</price>
+        <price>74098440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/83/1683830518509_1493.jpg</picture>
@@ -1459,7 +1459,7 @@
       </offer>
       <offer id="25115" available="true">
         <url>https://rublevka-road.ru/id25115</url>
-        <price>140696080</price>
+        <price>139963720</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/40/16400.jpg</picture>
@@ -1484,7 +1484,7 @@
       </offer>
       <offer id="25353" available="true">
         <url>https://rublevka-road.ru/id25353</url>
-        <price>827624000</price>
+        <price>823316000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/39/c4/39c4139276e65f60b9f7af18e6352b1a.jpg</picture>
@@ -1557,7 +1557,7 @@
       </offer>
       <offer id="26030" available="true">
         <url>https://rublevka-road.ru/id26030</url>
-        <price>140696080</price>
+        <price>139963720</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/19/96/19964.jpg</picture>
@@ -1574,7 +1574,7 @@
       </offer>
       <offer id="26076" available="true">
         <url>https://rublevka-road.ru/id26076</url>
-        <price>144834200</price>
+        <price>144080300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/0b/c9/0bc9369786974fdf1567afcb8dfcd2eb.jpg</picture>
@@ -1605,7 +1605,7 @@
       </offer>
       <offer id="26127" available="true">
         <url>https://rublevka-road.ru/id26127</url>
-        <price>140696080</price>
+        <price>139963720</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <picture>https://rublevka-road.ru/file/image/11/73/11731.jpg</picture>
@@ -1628,7 +1628,7 @@
       </offer>
       <offer id="26268" available="true">
         <url>https://rublevka-road.ru/id26268</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/12/11/12116.jpg</picture>
@@ -1676,7 +1676,7 @@
       </offer>
       <offer id="26662" available="true">
         <url>https://rublevka-road.ru/id26662</url>
-        <price>537955600</price>
+        <price>535155400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/26/66/26662-16190325283.jpg</picture>
@@ -1750,7 +1750,7 @@
       </offer>
       <offer id="27636" available="true">
         <url>https://rublevka-road.ru/id27636</url>
-        <price>248287200</price>
+        <price>246994800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/17/17178.jpg</picture>
@@ -1777,7 +1777,7 @@
       </offer>
       <offer id="28119" available="true">
         <url>https://rublevka-road.ru/id28119</url>
-        <price>231734720</price>
+        <price>230528480</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/21/02/21022.jpg</picture>
@@ -1831,7 +1831,7 @@
       </offer>
       <offer id="28206" available="true">
         <url>https://rublevka-road.ru/id28206</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/68/ab/68ab772f6becb06041b17b9d52f5d8b8.jpg</picture>
@@ -1855,7 +1855,7 @@
       </offer>
       <offer id="28248" available="true">
         <url>https://rublevka-road.ru/id28248</url>
-        <price>148972320</price>
+        <price>148196880</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/21/42/21429.jpg</picture>
@@ -1874,7 +1874,7 @@
       </offer>
       <offer id="28254" available="true">
         <url>https://rublevka-road.ru/id28254</url>
-        <price>869005200</price>
+        <price>864481800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/18/1718116218436_1171.jpg</picture>
@@ -1930,7 +1930,7 @@
       </offer>
       <offer id="29093" available="true">
         <url>https://rublevka-road.ru/id29093</url>
-        <price>172145792</price>
+        <price>171249728</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/23/05/23052.jpg</picture>
@@ -1956,7 +1956,7 @@
       </offer>
       <offer id="29103" available="true">
         <url>https://rublevka-road.ru/id29103</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/29/10/29103-16019051010.jpg</picture>
@@ -1981,7 +1981,7 @@
       </offer>
       <offer id="29104" available="true">
         <url>https://rublevka-road.ru/id29104</url>
-        <price>1034530000</price>
+        <price>1029145000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/23/14/23144.jpg</picture>
@@ -2028,7 +2028,7 @@
       </offer>
       <offer id="29122" available="true">
         <url>https://rublevka-road.ru/id29122</url>
-        <price>124143600</price>
+        <price>123497400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/23/56/23568.jpg</picture>
@@ -2052,7 +2052,7 @@
       </offer>
       <offer id="29126" available="true">
         <url>https://rublevka-road.ru/id29126</url>
-        <price>1365579600</price>
+        <price>1358471400</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/5b/ec/5bec63512203341cfb29167de8350f7d.jpg</picture>
@@ -2074,7 +2074,7 @@
       </offer>
       <offer id="29131" available="true">
         <url>https://rublevka-road.ru/id29131</url>
-        <price>397838857</price>
+        <price>395768001</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/23/66/23667.jpg</picture>
@@ -2093,7 +2093,7 @@
       </offer>
       <offer id="29134" available="true">
         <url>https://rublevka-road.ru/id29134</url>
-        <price>124143600</price>
+        <price>123497400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/23/70/23706.jpg</picture>
@@ -2119,7 +2119,7 @@
       </offer>
       <offer id="29176" available="true">
         <url>https://rublevka-road.ru/id29176</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/eb/f7/ebf746f7c3afaeded4f81b80b7fc334d.jpg</picture>
@@ -2145,7 +2145,7 @@
       </offer>
       <offer id="29193" available="true">
         <url>https://rublevka-road.ru/id29193</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/23/1723802113253_5918.jpg</picture>
@@ -2173,7 +2173,7 @@
       </offer>
       <offer id="29231" available="true">
         <url>https://rublevka-road.ru/id29231</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/25/05/25050.jpg</picture>
@@ -2191,7 +2191,7 @@
       </offer>
       <offer id="29286" available="true">
         <url>https://rublevka-road.ru/id29286</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/29/28/29286-16248997550.jpg</picture>
@@ -2216,7 +2216,7 @@
       </offer>
       <offer id="29410" available="true">
         <url>https://rublevka-road.ru/id29410</url>
-        <price>604165520</price>
+        <price>601020680</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/db/56/db564c24c2c66d3be28d0f6b2cf1c9a5.jpg</picture>
@@ -2323,7 +2323,7 @@
       </offer>
       <offer id="29467" available="true">
         <url>https://rublevka-road.ru/id29467</url>
-        <price>74486160</price>
+        <price>74098440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/9d/e2/9de2d55b1b6ee268bf6638926b6a4490.jpg</picture>
@@ -2346,7 +2346,7 @@
       </offer>
       <offer id="29533" available="true">
         <url>https://rublevka-road.ru/id29533</url>
-        <price>231734720</price>
+        <price>230528480</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/96/3f/963f19559ddb004735f8b80f30d30958.jpg</picture>
@@ -2370,7 +2370,7 @@
       </offer>
       <offer id="29535" available="true">
         <url>https://rublevka-road.ru/id29535</url>
-        <price>124143600</price>
+        <price>123497400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/29/31/29313.jpg</picture>
@@ -2396,7 +2396,7 @@
       </offer>
       <offer id="29575" available="true">
         <url>https://rublevka-road.ru/id29575</url>
-        <price>103453000</price>
+        <price>102914500</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <picture>https://rublevka-road.ru/file/image/28/52/28521.jpg</picture>
@@ -2418,7 +2418,7 @@
       </offer>
       <offer id="29619" available="true">
         <url>https://rublevka-road.ru/id29619</url>
-        <price>306220880</price>
+        <price>304626920</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/1e/7d/1e7df3ea41100a29e943e24b2a03778c.jpg</picture>
@@ -2447,7 +2447,7 @@
       </offer>
       <offer id="29625" available="true">
         <url>https://rublevka-road.ru/id29625</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/29/00/29004.jpg</picture>
@@ -2470,7 +2470,7 @@
       </offer>
       <offer id="29626" available="true">
         <url>https://rublevka-road.ru/id29626</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/66/af/66af4396f66eebd0f064ed582d8a1d25.jpg</picture>
@@ -2678,7 +2678,7 @@
       </offer>
       <offer id="29705" available="true">
         <url>https://rublevka-road.ru/id29705</url>
-        <price>413812000</price>
+        <price>411658000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/29/70/29705-15863689080.jpg</picture>
@@ -2807,7 +2807,7 @@
       </offer>
       <offer id="29785" available="true">
         <url>https://rublevka-road.ru/id29785</url>
-        <price>364154560</price>
+        <price>362259040</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/48/0f/480f39c13d58d44cfad4ce2f4307a512.jpg</picture>
@@ -2863,7 +2863,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29822" available="true">
         <url>https://rublevka-road.ru/id29822</url>
-        <price>82762400</price>
+        <price>82331600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/f0/5a/f05a0d1254106e17ed0a9ce44814d611.jpg</picture>
@@ -2889,7 +2889,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29848" available="true">
         <url>https://rublevka-road.ru/id29848</url>
-        <price>352898874</price>
+        <price>351061942</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/31/60/31603.jpg</picture>
@@ -2914,7 +2914,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29852" available="true">
         <url>https://rublevka-road.ru/id29852</url>
-        <price>537955600</price>
+        <price>535155400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/8d/a7/8da739b5a16e20dfc49c78233abe777b.jpg</picture>
@@ -2945,7 +2945,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29869" available="true">
         <url>https://rublevka-road.ru/id29869</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/b9/98/b998286317b46e93554ed9a22682f5a9.jpg</picture>
@@ -3039,7 +3039,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29882" available="true">
         <url>https://rublevka-road.ru/id29882</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/d1/44/d144e8bcc3f29da77270dad51ffaaaa7.jpg</picture>
@@ -3066,7 +3066,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29889" available="true">
         <url>https://rublevka-road.ru/id29889</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/e4/5b/e45b0def3f2674dfc5679439af790596.jpg</picture>
@@ -3090,7 +3090,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29893" available="true">
         <url>https://rublevka-road.ru/id29893</url>
-        <price>157248560</price>
+        <price>156430040</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/29/89/29893-15871272534.jpg</picture>
@@ -3114,7 +3114,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="29895" available="true">
         <url>https://rublevka-road.ru/id29895</url>
-        <price>148972320</price>
+        <price>148196880</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/23/84/2384bcb327cc0ecaeca3bef31d5fa3a5.jpg</picture>
@@ -3164,7 +3164,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30321" available="true">
         <url>https://rublevka-road.ru/id30321</url>
-        <price>48829816</price>
+        <price>48575644</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/74/1674935201110_3748.jpg</picture>
@@ -3192,7 +3192,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30322" available="true">
         <url>https://rublevka-road.ru/id30322</url>
-        <price>106763496</price>
+        <price>106207764</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/74/1674933914871_1737.jpeg</picture>
@@ -3223,7 +3223,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30326" available="true">
         <url>https://rublevka-road.ru/id30326</url>
-        <price>157248560</price>
+        <price>156430040</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/33/1633780697568_369.jpg</picture>
@@ -3248,7 +3248,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30344" available="true">
         <url>https://rublevka-road.ru/id30344</url>
-        <price>2069060000</price>
+        <price>2058290000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/bf/38/bf3893a342c677d8ea5f2ff1afbd9be6.jpg</picture>
@@ -3277,7 +3277,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30352" available="true">
         <url>https://rublevka-road.ru/id30352</url>
-        <price>322773360</price>
+        <price>321093240</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/ef/c7/efc77be6d58e56ae070202d08897ce18.jpg</picture>
@@ -3304,7 +3304,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30364" available="true">
         <url>https://rublevka-road.ru/id30364</url>
-        <price>227596600</price>
+        <price>226411900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/bb/59/bb5928b3b63dd2632407401f3ec183a0.jpg</picture>
@@ -3406,7 +3406,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30566" available="true">
         <url>https://rublevka-road.ru/id30566</url>
-        <price>55450808</price>
+        <price>55162172</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/02/49/02495f9c0431528211db1fd74cf67e8b.jpg</picture>
@@ -3452,7 +3452,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30603" available="true">
         <url>https://rublevka-road.ru/id30603</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/00/df/00df0440ad9d1dbf985d523d07dd0a95.jpg</picture>
@@ -3477,7 +3477,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30622" available="true">
         <url>https://rublevka-road.ru/id30622</url>
-        <price>405535760</price>
+        <price>403424840</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/18/e6/18e6562c1472247209dc4d21cb28e7b9.jpg</picture>
@@ -3507,7 +3507,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30628" available="true">
         <url>https://rublevka-road.ru/id30628</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/92/1792eb587586587f5d3cea4a8602f120.jpg</picture>
@@ -3621,7 +3621,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30655" available="true">
         <url>https://rublevka-road.ru/id30655</url>
-        <price>579336800</price>
+        <price>576321200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/5a/7a/5a7a92fb264626b8ac6c5549c5ce963c.jpg</picture>
@@ -3648,7 +3648,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30657" available="true">
         <url>https://rublevka-road.ru/id30657</url>
-        <price>274508811</price>
+        <price>273079921</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/b3/5f/b35fed86da4289d29fc355c5fa2683d2.jpg</picture>
@@ -3693,7 +3693,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30661" available="true">
         <url>https://rublevka-road.ru/id30661</url>
-        <price>681879414</price>
+        <price>678330052</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30661-15964833950.jpg</picture>
@@ -3796,7 +3796,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30672" available="true">
         <url>https://rublevka-road.ru/id30672</url>
-        <price>620718000</price>
+        <price>617487000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/72/5a/725a688fbb674569077b571e0bf6dc99.jpg</picture>
@@ -3828,7 +3828,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30674" available="true">
         <url>https://rublevka-road.ru/id30674</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/bd/59/bd59cbe94107e4b7ac7bce8e07d4ac50.jpg</picture>
@@ -3862,7 +3862,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30676" available="true">
         <url>https://rublevka-road.ru/id30676</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/48/1648545576053_7559.jpg</picture>
@@ -3890,7 +3890,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30679" available="true">
         <url>https://rublevka-road.ru/id30679</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/5e/c2/5ec20f41e5d568b58927b0d94d700c0d.jpg</picture>
@@ -3923,7 +3923,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30680" available="true">
         <url>https://rublevka-road.ru/id30680</url>
-        <price>310359000</price>
+        <price>308743500</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30680-16184131252.jpg</picture>
@@ -3962,7 +3962,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30681" available="true">
         <url>https://rublevka-road.ru/id30681</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30681-161839430210.jpg</picture>
@@ -3997,7 +3997,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30682" available="true">
         <url>https://rublevka-road.ru/id30682</url>
-        <price>595889280</price>
+        <price>592787520</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/68/8a/688a6cc2d76f6b85e6e88b71744a8fc2.jpg</picture>
@@ -4063,7 +4063,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30684" available="true">
         <url>https://rublevka-road.ru/id30684</url>
-        <price>703480400</price>
+        <price>699818600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30684-16184121541.jpg</picture>
@@ -4100,7 +4100,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30690" available="true">
         <url>https://rublevka-road.ru/id30690</url>
-        <price>2482872000</price>
+        <price>2469948000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/86/1686658558959_6242.jpg</picture>
@@ -4135,7 +4135,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30691" available="true">
         <url>https://rublevka-road.ru/id30691</url>
-        <price>678651680</price>
+        <price>675119120</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30691-16184067506.jpg</picture>
@@ -4173,7 +4173,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30692" available="true">
         <url>https://rublevka-road.ru/id30692</url>
-        <price>347602080</price>
+        <price>345792720</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/fd/a4/fda446d7ecf7be3c9a07459bf1e79b4a.jpg</picture>
@@ -4212,7 +4212,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30700" available="true">
         <url>https://rublevka-road.ru/id30700</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/86/1686917876821_6557.jpeg</picture>
@@ -4297,7 +4297,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30713" available="true">
         <url>https://rublevka-road.ru/id30713</url>
-        <price>248287200</price>
+        <price>246994800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/45/be/45be8795aa8a728cc499a82177834745.jpg</picture>
@@ -4378,7 +4378,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30772" available="true">
         <url>https://rublevka-road.ru/id30772</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30772-15915351360.jpg</picture>
@@ -4406,7 +4406,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30805" available="true">
         <url>https://rublevka-road.ru/id30805</url>
-        <price>182077280</price>
+        <price>181129520</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30805-161488952514.jpg</picture>
@@ -4463,7 +4463,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30821" available="true">
         <url>https://rublevka-road.ru/id30821</url>
-        <price>711326276</price>
+        <price>707623636</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/75/58/75586c05230f68373b275da18b2b68ba.jpg</picture>
@@ -4496,7 +4496,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30831" available="true">
         <url>https://rublevka-road.ru/id30831</url>
-        <price>264839680</price>
+        <price>263461120</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/ca/da/cadacf7865dc9026960abe6bca872626.jpg</picture>
@@ -4526,7 +4526,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30832" available="true">
         <url>https://rublevka-road.ru/id30832</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/84/49/844941d47f2cf06841d2333e0b83f915.jpg</picture>
@@ -4554,7 +4554,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30835" available="true">
         <url>https://rublevka-road.ru/id30835</url>
-        <price>455193200</price>
+        <price>452823800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/4b/4a/4b4a80a70018acdd2e4ff2c57e9066be.jpg</picture>
@@ -4603,7 +4603,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30845" available="true">
         <url>https://rublevka-road.ru/id30845</url>
-        <price>173801040</price>
+        <price>172896360</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/5f/a9/5fa94702c075c7c62333fbe74c0ffd6e.jpg</picture>
@@ -4654,7 +4654,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30854" available="true">
         <url>https://rublevka-road.ru/id30854</url>
-        <price>202767880</price>
+        <price>201712420</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/bb/9c/bb9c7f34109ae285623f20ed34548450.jpg</picture>
@@ -4682,7 +4682,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30864" available="true">
         <url>https://rublevka-road.ru/id30864</url>
-        <price>190353520</price>
+        <price>189362680</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/9f/f4/9ff4bb44addd8255add5f30d03240ab3.jpg</picture>
@@ -4799,7 +4799,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30914" available="true">
         <url>https://rublevka-road.ru/id30914</url>
-        <price>150643290</price>
+        <price>149621250</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/43/79/43792dac32e4a41bc0849af80f556e6e.jpg</picture>
@@ -4850,7 +4850,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30923" available="true">
         <url>https://rublevka-road.ru/id30923</url>
-        <price>132337078</price>
+        <price>131648228</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/43/1643707871643_769.jpeg</picture>
@@ -4903,7 +4903,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30937" available="true">
         <url>https://rublevka-road.ru/id30937</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/15/80/15806495190.jpg</picture>
@@ -4930,7 +4930,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30938" available="true">
         <url>https://rublevka-road.ru/id30938</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/30/id30938-15806693220.jpg</picture>
@@ -4955,7 +4955,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="30949" available="true">
         <url>https://rublevka-road.ru/id30949</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/15/82/15826465310.jpeg</picture>
@@ -5004,7 +5004,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31010" available="true">
         <url>https://rublevka-road.ru/id31010</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31010-16018134649.jpg</picture>
@@ -5049,7 +5049,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31080" available="true">
         <url>https://rublevka-road.ru/id31080</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31080-15916344990.jpg</picture>
@@ -5081,7 +5081,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31100" available="true">
         <url>https://rublevka-road.ru/id31100</url>
-        <price>703480400</price>
+        <price>699818600</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31100-15931886170.jpg</picture>
@@ -5130,7 +5130,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31111" available="true">
         <url>https://rublevka-road.ru/id31111</url>
-        <price>455193200</price>
+        <price>452823800</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31111-15941075980.png</picture>
@@ -5158,7 +5158,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31119" available="true">
         <url>https://rublevka-road.ru/id31119</url>
-        <price>347602080</price>
+        <price>345792720</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/07/1707897630247_9833.jpg</picture>
@@ -5211,7 +5211,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31135" available="true">
         <url>https://rublevka-road.ru/id31135</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31135-15947882300.jpg</picture>
@@ -5236,7 +5236,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31136" available="true">
         <url>https://rublevka-road.ru/id31136</url>
-        <price>1315922160</price>
+        <price>1309072440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31136-15948110190.jpg</picture>
@@ -5261,7 +5261,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31137" available="true">
         <url>https://rublevka-road.ru/id31137</url>
-        <price>347602080</price>
+        <price>345792720</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31137-15948271710.jpg</picture>
@@ -5288,7 +5288,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31138" available="true">
         <url>https://rublevka-road.ru/id31138</url>
-        <price>579336800</price>
+        <price>576321200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31138-15948274390.jpg</picture>
@@ -5440,7 +5440,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31216" available="true">
         <url>https://rublevka-road.ru/id31216</url>
-        <price>1034530000</price>
+        <price>1029145000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31216-15969094170.jpg</picture>
@@ -5472,7 +5472,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31219" available="true">
         <url>https://rublevka-road.ru/id31219</url>
-        <price>354454800</price>
+        <price>352050000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31219-15970475820.jpg</picture>
@@ -5499,7 +5499,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31236" available="true">
         <url>https://rublevka-road.ru/id31236</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31236-15979251290.jpg</picture>
@@ -5535,7 +5535,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31259" available="true">
         <url>https://rublevka-road.ru/id31259</url>
-        <price>106247826</price>
+        <price>105526988</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31259-159887133722.jpeg</picture>
@@ -5607,7 +5607,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31273" available="true">
         <url>https://rublevka-road.ru/id31273</url>
-        <price>537955600</price>
+        <price>535155400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31273-16002588600.jpg</picture>
@@ -5720,7 +5720,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31296" available="true">
         <url>https://rublevka-road.ru/id31296</url>
-        <price>326911480</price>
+        <price>325209820</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31296-16013793190.jpg</picture>
@@ -5796,7 +5796,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31311" available="true">
         <url>https://rublevka-road.ru/id31311</url>
-        <price>413812000</price>
+        <price>411658000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31311-160164669613.jpg</picture>
@@ -5854,7 +5854,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31319" available="true">
         <url>https://rublevka-road.ru/id31319</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/31/31/31319id31042-15872135970.jpg</picture>
@@ -5901,7 +5901,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31323" available="true">
         <url>https://rublevka-road.ru/id31323</url>
-        <price>1473170720</price>
+        <price>1465502480</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31323-16190194310.jpg</picture>
@@ -5927,7 +5927,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31327" available="true">
         <url>https://rublevka-road.ru/id31327</url>
-        <price>148972320</price>
+        <price>148196880</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31327-16018161440.jpg</picture>
@@ -5953,7 +5953,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31330" available="true">
         <url>https://rublevka-road.ru/id31330</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/08/1708628474600_585.jpg</picture>
@@ -5979,7 +5979,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31336" available="true">
         <url>https://rublevka-road.ru/id31336</url>
-        <price>409673880</price>
+        <price>407541420</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31336-16019991690.jpg</picture>
@@ -6004,7 +6004,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31337" available="true">
         <url>https://rublevka-road.ru/id31337</url>
-        <price>409673880</price>
+        <price>407541420</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31337-16020036320.jpg</picture>
@@ -6029,7 +6029,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31339" available="true">
         <url>https://rublevka-road.ru/id31339</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31339-16020760720.jpg</picture>
@@ -6079,7 +6079,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31343" available="true">
         <url>https://rublevka-road.ru/id31343</url>
-        <price>744861600</price>
+        <price>740984400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31343-160209287216.jpg</picture>
@@ -6105,7 +6105,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31344" available="true">
         <url>https://rublevka-road.ru/id31344</url>
-        <price>1696629200</price>
+        <price>1687797800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31344-16020944650.jpg</picture>
@@ -6131,7 +6131,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31345" available="true">
         <url>https://rublevka-road.ru/id31345</url>
-        <price>910386400</price>
+        <price>905647600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31345-16021658021.jpg</picture>
@@ -6156,7 +6156,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31347" available="true">
         <url>https://rublevka-road.ru/id31347</url>
-        <price>926938880</price>
+        <price>922113920</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31347-16021673610.jpg</picture>
@@ -6181,7 +6181,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31348" available="true">
         <url>https://rublevka-road.ru/id31348</url>
-        <price>926938880</price>
+        <price>922113920</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31348-16021681620.jpg</picture>
@@ -6206,7 +6206,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31349" available="true">
         <url>https://rublevka-road.ru/id31349</url>
-        <price>869005200</price>
+        <price>864481800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31349-160216847124.jpg</picture>
@@ -6263,7 +6263,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31353" available="true">
         <url>https://rublevka-road.ru/id31353</url>
-        <price>128281720</price>
+        <price>127613980</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31353-16021789870.jpg</picture>
@@ -6324,7 +6324,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31363" available="true">
         <url>https://rublevka-road.ru/id31363</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/38/1638883157765_883.jpg</picture>
@@ -6384,7 +6384,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31366" available="true">
         <url>https://rublevka-road.ru/id31366</url>
-        <price>571060560</price>
+        <price>568088040</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31366-16027603820.jpg</picture>
@@ -6417,7 +6417,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31367" available="true">
         <url>https://rublevka-road.ru/id31367</url>
-        <price>455193200</price>
+        <price>452823800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31367-160276164111.jpg</picture>
@@ -6450,7 +6450,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31368" available="true">
         <url>https://rublevka-road.ru/id31368</url>
-        <price>310359000</price>
+        <price>308743500</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31368-16027627540.jpg</picture>
@@ -6516,7 +6516,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31377" available="true">
         <url>https://rublevka-road.ru/id31377</url>
-        <price>703480400</price>
+        <price>699818600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31377-16029393640.jpg</picture>
@@ -6587,7 +6587,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31408" available="true">
         <url>https://rublevka-road.ru/id31408</url>
-        <price>256563440</price>
+        <price>255227960</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31408-16039814900.jpg</picture>
@@ -6665,7 +6665,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31434" available="true">
         <url>https://rublevka-road.ru/id31434</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31434-16044885240.jpg</picture>
@@ -6694,7 +6694,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31436" available="true">
         <url>https://rublevka-road.ru/id31436</url>
-        <price>364154560</price>
+        <price>362259040</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31436-16044893521.jpg</picture>
@@ -6719,7 +6719,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31439" available="true">
         <url>https://rublevka-road.ru/id31439</url>
-        <price>82762400</price>
+        <price>82331600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31439-16045740950.jpg</picture>
@@ -6778,7 +6778,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31451" available="true">
         <url>https://rublevka-road.ru/id31451</url>
-        <price>566922440</price>
+        <price>563971460</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31451-160526709017.jpg</picture>
@@ -6870,7 +6870,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31531" available="true">
         <url>https://rublevka-road.ru/id31531</url>
-        <price>1241436000</price>
+        <price>1234974000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31531-161053562710.jpeg</picture>
@@ -6919,7 +6919,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31541" available="true">
         <url>https://rublevka-road.ru/id31541</url>
-        <price>1655248000</price>
+        <price>1646632000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31541-16108000400.jpg</picture>
@@ -6947,7 +6947,7 @@ SPA-комплекс с бассейном, сауной, джакузи, ком
       </offer>
       <offer id="31552" available="true">
         <url>https://rublevka-road.ru/id31552</url>
-        <price>488298160</price>
+        <price>485756440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31552-16109741610.jpg</picture>
@@ -7082,7 +7082,7 @@ Master Suite с
       </offer>
       <offer id="31553" available="true">
         <url>https://rublevka-road.ru/id31553</url>
-        <price>2069060000</price>
+        <price>2058290000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31553-16109897910.jpg</picture>
@@ -7110,7 +7110,7 @@ Master Suite с
       </offer>
       <offer id="31557" available="true">
         <url>https://rublevka-road.ru/id31557</url>
-        <price>1220745400</price>
+        <price>1214391100</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31557-16111619630.jpg</picture>
@@ -7200,7 +7200,7 @@ Master Suite с
       </offer>
       <offer id="31577" available="true">
         <url>https://rublevka-road.ru/id31577</url>
-        <price>537955600</price>
+        <price>535155400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/78/1678444386764_678.jpg</picture>
@@ -7234,7 +7234,7 @@ Master Suite с
       </offer>
       <offer id="31579" available="true">
         <url>https://rublevka-road.ru/id31579</url>
-        <price>154583611</price>
+        <price>153778962</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31579-16118279660.jpg</picture>
@@ -7268,7 +7268,7 @@ Master Suite с
       </offer>
       <offer id="31589" available="true">
         <url>https://rublevka-road.ru/id31589</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31589-16119113130.jpg</picture>
@@ -7322,7 +7322,7 @@ Master Suite с
       </offer>
       <offer id="31594" available="true">
         <url>https://rublevka-road.ru/id31594</url>
-        <price>182077280</price>
+        <price>181129520</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31594-16119388281.jpg</picture>
@@ -7352,7 +7352,7 @@ Master Suite с
       </offer>
       <offer id="31595" available="true">
         <url>https://rublevka-road.ru/id31595</url>
-        <price>322773360</price>
+        <price>321093240</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31595-16119451600.jpg</picture>
@@ -7538,7 +7538,7 @@ Master Suite с
       </offer>
       <offer id="31623" available="true">
         <url>https://rublevka-road.ru/id31623</url>
-        <price>99314880</price>
+        <price>98797920</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31623-16131458240.jpg</picture>
@@ -7572,7 +7572,7 @@ Master Suite с
       </offer>
       <offer id="31624" available="true">
         <url>https://rublevka-road.ru/id31624</url>
-        <price>136557960</price>
+        <price>135847140</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31624-16131518170.jpg</picture>
@@ -7599,7 +7599,7 @@ Master Suite с
       </offer>
       <offer id="31632" available="true">
         <url>https://rublevka-road.ru/id31632</url>
-        <price>368292680</price>
+        <price>366375620</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31632-16135582050.jpg</picture>
@@ -7685,7 +7685,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31647" available="true">
         <url>https://rublevka-road.ru/id31647</url>
-        <price>852452720</price>
+        <price>848015480</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31647-16148517740.jpg</picture>
@@ -7711,7 +7711,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31648" available="true">
         <url>https://rublevka-road.ru/id31648</url>
-        <price>347602080</price>
+        <price>345792720</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31648-16148610120.jpg</picture>
@@ -7739,7 +7739,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31653" available="true">
         <url>https://rublevka-road.ru/id31653</url>
-        <price>455193200</price>
+        <price>452823800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31653-161503323221.jpg</picture>
@@ -7793,7 +7793,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31678" available="true">
         <url>https://rublevka-road.ru/id31678</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31678-16155698934.jpg</picture>
@@ -7861,7 +7861,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31685" available="true">
         <url>https://rublevka-road.ru/id31685</url>
-        <price>372430800</price>
+        <price>370492200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31685-161598337111.jpg</picture>
@@ -7956,7 +7956,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31700" available="true">
         <url>https://rublevka-road.ru/id31700</url>
-        <price>2317347200</price>
+        <price>2305284800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/34/1634308532766_7022.jpg</picture>
@@ -7981,7 +7981,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31713" available="true">
         <url>https://rublevka-road.ru/id31713</url>
-        <price>73294381</price>
+        <price>72912865</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31713-16166892450.jpg</picture>
@@ -8050,7 +8050,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31745" available="true">
         <url>https://rublevka-road.ru/id31745</url>
-        <price>413812000</price>
+        <price>411658000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31745-16173769520.jpg</picture>
@@ -8101,7 +8101,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31762" available="true">
         <url>https://rublevka-road.ru/id31762</url>
-        <price>455193200</price>
+        <price>452823800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31762-16182253560.jpg</picture>
@@ -8127,7 +8127,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31764" available="true">
         <url>https://rublevka-road.ru/id31764</url>
-        <price>182366995</price>
+        <price>181129725</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31764-16182467790.jpg</picture>
@@ -8163,7 +8163,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31768" available="true">
         <url>https://rublevka-road.ru/id31768</url>
-        <price>380707040</price>
+        <price>378725360</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31768-161857480817.jpg</picture>
@@ -8217,7 +8217,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31777" available="true">
         <url>https://rublevka-road.ru/id31777</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31777-16188377795.jpg</picture>
@@ -8267,7 +8267,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31785" available="true">
         <url>https://rublevka-road.ru/id31785</url>
-        <price>281392160</price>
+        <price>279927440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/23/1723289665300_9171.jpg</picture>
@@ -8303,7 +8303,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31796" available="true">
         <url>https://rublevka-road.ru/id31796</url>
-        <price>99316287</price>
+        <price>98799320</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31796-16191754440.jpg</picture>
@@ -8673,7 +8673,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31908" available="true">
         <url>https://rublevka-road.ru/id31908</url>
-        <price>57933680</price>
+        <price>57632120</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31908-16213595070.jpg</picture>
@@ -9182,7 +9182,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31962" available="true">
         <url>https://rublevka-road.ru/id31962</url>
-        <price>2069060000</price>
+        <price>2058290000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/72/1672773682158_5055.jpg</picture>
@@ -9234,7 +9234,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31979" available="true">
         <url>https://rublevka-road.ru/id31979</url>
-        <price>579336800</price>
+        <price>576321200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31979-16230800014.jpg</picture>
@@ -9316,7 +9316,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="31998" available="true">
         <url>https://rublevka-road.ru/id31998</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31998-16237759330.jpg</picture>
@@ -9372,7 +9372,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32017" available="true">
         <url>https://rublevka-road.ru/id32017</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/32/id32017-16243003210.jpg</picture>
@@ -9407,7 +9407,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32018" available="true">
         <url>https://rublevka-road.ru/id32018</url>
-        <price>723210956</price>
+        <price>719446453</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/32/id32018-16243004890.jpg</picture>
@@ -9484,7 +9484,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32026" available="true">
         <url>https://rublevka-road.ru/id32026</url>
-        <price>794519040</price>
+        <price>790383360</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/32/id32026-16246285890.jpg</picture>
@@ -9508,7 +9508,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32027" available="true">
         <url>https://rublevka-road.ru/id32027</url>
-        <price>198629760</price>
+        <price>197595840</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/32/id32027-16246293250.jpg</picture>
@@ -9645,7 +9645,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32087" available="true">
         <url>https://rublevka-road.ru/id32087</url>
-        <price>310359000</price>
+        <price>308743500</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/30/1630869714653_2592.jpeg</picture>
@@ -9728,7 +9728,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32092" available="true">
         <url>https://rublevka-road.ru/id32092</url>
-        <price>1158673600</price>
+        <price>1152642400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/31/1631211299546_7669.jpeg</picture>
@@ -9977,7 +9977,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32123" available="true">
         <url>https://rublevka-road.ru/id32123</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/32/1632394898163_6778.jpg</picture>
@@ -10049,7 +10049,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32142" available="true">
         <url>https://rublevka-road.ru/id32142</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/33/1633276310252_5572.jpg</picture>
@@ -10131,7 +10131,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32147" available="true">
         <url>https://rublevka-road.ru/id32147</url>
-        <price>413812000</price>
+        <price>411658000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/33/1633371863090_3077.jpg</picture>
@@ -10156,7 +10156,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32151" available="true">
         <url>https://rublevka-road.ru/id32151</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/33/1633447594890_7281.jpg</picture>
@@ -10203,7 +10203,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32160" available="true">
         <url>https://rublevka-road.ru/id32160</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/33/1633968879449_4649.jpg</picture>
@@ -10546,7 +10546,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32197" available="true">
         <url>https://rublevka-road.ru/id32197</url>
-        <price>620718000</price>
+        <price>617487000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/36/1636468189712_9273.jpg</picture>
@@ -10579,7 +10579,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32201" available="true">
         <url>https://rublevka-road.ru/id32201</url>
-        <price>993148800</price>
+        <price>987979200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31531-161053562710.jpeg</picture>
@@ -10671,7 +10671,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32212" available="true">
         <url>https://rublevka-road.ru/id32212</url>
-        <price>488298160</price>
+        <price>485756440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/38/1638976831378_7227.jpg</picture>
@@ -10889,7 +10889,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32239" available="true">
         <url>https://rublevka-road.ru/id32239</url>
-        <price>1241436000</price>
+        <price>1234974000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/66/1666432649946_6511.jpg</picture>
@@ -10956,7 +10956,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32262" available="true">
         <url>https://rublevka-road.ru/id32262</url>
-        <price>190353520</price>
+        <price>189362680</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/42/1642521929106_4196.jpg</picture>
@@ -10984,7 +10984,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32264" available="true">
         <url>https://rublevka-road.ru/id32264</url>
-        <price>240010960</price>
+        <price>238761640</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/42/1642760677832_9946.jpg</picture>
@@ -11031,7 +11031,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32266" available="true">
         <url>https://rublevka-road.ru/id32266</url>
-        <price>172464427</price>
+        <price>171566705</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/42/1642765331893_5533.jpg</picture>
@@ -11052,7 +11052,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32267" available="true">
         <url>https://rublevka-road.ru/id32267</url>
-        <price>201022421</price>
+        <price>199976047</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/42/1642765331893_5533.jpg</picture>
@@ -11157,7 +11157,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32277" available="true">
         <url>https://rublevka-road.ru/id32277</url>
-        <price>159499697</price>
+        <price>158669460</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/43/1643360648737_65.png</picture>
@@ -11190,7 +11190,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32278" available="true">
         <url>https://rublevka-road.ru/id32278</url>
-        <price>166153794</price>
+        <price>165288920</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/43/1643360648737_65.png</picture>
@@ -11223,7 +11223,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32279" available="true">
         <url>https://rublevka-road.ru/id32279</url>
-        <price>147780541</price>
+        <price>147011305</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/43/1643360648737_65.png</picture>
@@ -11256,7 +11256,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32293" available="true">
         <url>https://rublevka-road.ru/id32293</url>
-        <price>430364480</price>
+        <price>428124320</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/45/1645210345845_4019.jpg</picture>
@@ -11393,7 +11393,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32314" available="true">
         <url>https://rublevka-road.ru/id32314</url>
-        <price>66209920</price>
+        <price>65865280</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/46/1646145955271_2988.jpg</picture>
@@ -11479,7 +11479,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32334" available="true">
         <url>https://rublevka-road.ru/id32334</url>
-        <price>811071520</price>
+        <price>806849680</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/56/1656246441100_9657.jpg</picture>
@@ -11767,7 +11767,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32369" available="true">
         <url>https://rublevka-road.ru/id32369</url>
-        <price>198629760</price>
+        <price>197595840</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/48/1648658935881_4958.jpg</picture>
@@ -11796,7 +11796,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32382" available="true">
         <url>https://rublevka-road.ru/id32382</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/49/1649674372922_5193.jpg</picture>
@@ -11911,7 +11911,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32406" available="true">
         <url>https://rublevka-road.ru/id32406</url>
-        <price>297944640</price>
+        <price>296393760</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/51/1651077020428_5220.jpeg</picture>
@@ -11937,7 +11937,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32414" available="true">
         <url>https://rublevka-road.ru/id32414</url>
-        <price>513126880</price>
+        <price>510455920</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/51/1651832778788_742.jpg</picture>
@@ -12018,7 +12018,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32435" available="true">
         <url>https://rublevka-road.ru/id32435</url>
-        <price>132419840</price>
+        <price>131730560</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/59/9e/599eb3bae656e2cb54615f9dcf1c9efc.jpg</picture>
@@ -12044,7 +12044,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32440" available="true">
         <url>https://rublevka-road.ru/id32440</url>
-        <price>827624000</price>
+        <price>823316000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/54/1654110609483_4026.jpg</picture>
@@ -12333,7 +12333,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32479" available="true">
         <url>https://rublevka-road.ru/id32479</url>
-        <price>537955600</price>
+        <price>535155400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/57/1657366390536_3524.jpeg</picture>
@@ -12369,7 +12369,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32481" available="true">
         <url>https://rublevka-road.ru/id32481</url>
-        <price>463469440</price>
+        <price>461056960</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/57/1657714700922_7757.jpg</picture>
@@ -12441,7 +12441,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32484" available="true">
         <url>https://rublevka-road.ru/id32484</url>
-        <price>604165520</price>
+        <price>601020680</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/57/1657724498445_3283.jpg</picture>
@@ -12495,7 +12495,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32491" available="true">
         <url>https://rublevka-road.ru/id32491</url>
-        <price>314497120</price>
+        <price>312860080</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/57/1657990896938_485.jpg</picture>
@@ -12579,7 +12579,7 @@ Cантехника: испанское производство ( ROCA)
       </offer>
       <offer id="32497" available="true">
         <url>https://rublevka-road.ru/id32497</url>
-        <price>132419840</price>
+        <price>131730560</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/58/1658319755746_8330.jpg</picture>
@@ -12674,7 +12674,7 @@ SPA – бассейн, сауна, душевая, комната отдыха,
       </offer>
       <offer id="32504" available="true">
         <url>https://rublevka-road.ru/id32504</url>
-        <price>223458480</price>
+        <price>222295320</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/58/1658660776818_7665.jpg</picture>
@@ -12793,7 +12793,7 @@ SPA – бассейн, сауна, душевая, комната отдыха,
       </offer>
       <offer id="32521" available="true">
         <url>https://rublevka-road.ru/id32521</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/60/1660405898781_8640.jpg</picture>
@@ -13002,7 +13002,7 @@ Dietrich. Цоколь: винная комната, кинотеатр, ком�
       </offer>
       <offer id="32535" available="true">
         <url>https://rublevka-road.ru/id32535</url>
-        <price>1033702376</price>
+        <price>1028321684</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/60/1660574040152_6977.jpeg</picture>
@@ -13077,7 +13077,7 @@ Dietrich. Цоколь: винная комната, кинотеатр, ком�
       </offer>
       <offer id="32537" available="true">
         <url>https://rublevka-road.ru/id32537</url>
-        <price>371603176</price>
+        <price>369668884</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/60/1660577685678_3157.jpeg</picture>
@@ -13467,7 +13467,7 @@ Honeywell; функционирует канальное VRV кондицион�
       </offer>
       <offer id="32561" available="true">
         <url>https://rublevka-road.ru/id32561</url>
-        <price>281392160</price>
+        <price>279927440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/62/1662567118221_7968.jpg</picture>
@@ -13780,7 +13780,7 @@ Honeywell; функционирует канальное VRV кондицион�
       </offer>
       <offer id="32599" available="true">
         <url>https://rublevka-road.ru/id32599</url>
-        <price>744861600</price>
+        <price>740984400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/65/1665223343834_2419.jpg</picture>
@@ -13808,7 +13808,7 @@ Honeywell; функционирует канальное VRV кондицион�
       </offer>
       <offer id="32601" available="true">
         <url>https://rublevka-road.ru/id32601</url>
-        <price>827624000</price>
+        <price>823316000</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/65/1665240408632_4113.jpg</picture>
@@ -13826,7 +13826,7 @@ Honeywell; функционирует канальное VRV кондицион�
       </offer>
       <offer id="32602" available="true">
         <url>https://rublevka-road.ru/id32602</url>
-        <price>827624000</price>
+        <price>823316000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/65/1665241115618_4935.jpg</picture>
@@ -13867,7 +13867,7 @@ Honeywell; функционирует канальное VRV кондицион�
       </offer>
       <offer id="32610" available="true">
         <url>https://rublevka-road.ru/id32610</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/65/1665923016061_1286.jpg</picture>
@@ -14316,7 +14316,7 @@ Honeywell; функционирует канальное VRV кондицион�
       </offer>
       <offer id="32664" available="true">
         <url>https://rublevka-road.ru/id32664</url>
-        <price>144834200</price>
+        <price>144080300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/67/1667486874691_6863.jpg</picture>
@@ -14852,7 +14852,7 @@ Honeywell; функционирует канальное VRV кондицион�
       </offer>
       <offer id="32769" available="true">
         <url>https://rublevka-road.ru/id32769</url>
-        <price>993148800</price>
+        <price>987979200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/71/1671986567711_4489.jpg</picture>
@@ -15588,7 +15588,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32821" available="true">
         <url>https://rublevka-road.ru/id32821</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/75/1675684589350_8991.jpg</picture>
@@ -15687,7 +15687,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32828" available="true">
         <url>https://rublevka-road.ru/id32828</url>
-        <price>446916960</price>
+        <price>444590640</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/76/1676032019970_850.jpeg</picture>
@@ -15892,7 +15892,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32853" available="true">
         <url>https://rublevka-road.ru/id32853</url>
-        <price>273115920</price>
+        <price>271694280</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/76/1676652906808_3498.jpg</picture>
@@ -15929,7 +15929,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32854" available="true">
         <url>https://rublevka-road.ru/id32854</url>
-        <price>144834200</price>
+        <price>144080300</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/76/1676654636455_383.jpg</picture>
@@ -16013,7 +16013,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32862" available="true">
         <url>https://rublevka-road.ru/id32862</url>
-        <price>2482872000</price>
+        <price>2469948000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/76/1676727408483_8789.jpeg</picture>
@@ -16533,7 +16533,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32919" available="true">
         <url>https://rublevka-road.ru/id32919</url>
-        <price>446916960</price>
+        <price>444590640</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/78/1678381971319_4113.jpg</picture>
@@ -16567,7 +16567,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32921" available="true">
         <url>https://rublevka-road.ru/id32921</url>
-        <price>347602080</price>
+        <price>345792720</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/78/1678439722922_6026.jpg</picture>
@@ -16598,7 +16598,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32923" available="true">
         <url>https://rublevka-road.ru/id32923</url>
-        <price>302082760</price>
+        <price>300510340</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/78/1678442297956_8720.jpg</picture>
@@ -16964,7 +16964,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32956" available="true">
         <url>https://rublevka-road.ru/id32956</url>
-        <price>571060560</price>
+        <price>568088040</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/79/1679130549020_5375.jpeg</picture>
@@ -17224,7 +17224,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32970" available="true">
         <url>https://rublevka-road.ru/id32970</url>
-        <price>579336800</price>
+        <price>576321200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/79/1679234316223_4266.jpg</picture>
@@ -17330,7 +17330,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32980" available="true">
         <url>https://rublevka-road.ru/id32980</url>
-        <price>910386400</price>
+        <price>905647600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/79/1679396070449_4292.jpeg</picture>
@@ -17612,7 +17612,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="32997" available="true">
         <url>https://rublevka-road.ru/id32997</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/79/1679913312825_553.jpg</picture>
@@ -17690,7 +17690,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="33009" available="true">
         <url>https://rublevka-road.ru/id33009</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/80/1680683983881_8526.jpeg</picture>
@@ -17763,7 +17763,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="33014" available="true">
         <url>https://rublevka-road.ru/id33014</url>
-        <price>3310496000</price>
+        <price>3293264000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/81/1681138663498_1725.jpg</picture>
@@ -17788,7 +17788,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="33015" available="true">
         <url>https://rublevka-road.ru/id33015</url>
-        <price>2648396800</price>
+        <price>2634611200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/81/1681134902491_2945.jpg</picture>
@@ -17813,7 +17813,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="33016" available="true">
         <url>https://rublevka-road.ru/id33016</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/81/1681210331580_1148.jpg</picture>
@@ -18078,7 +18078,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="33060" available="true">
         <url>https://rublevka-road.ru/id33060</url>
-        <price>86900520</price>
+        <price>86448180</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/09/1709146971645_3068.jpg</picture>
@@ -18104,7 +18104,7 @@ Concrette™ - эта технология признана лучшей
       </offer>
       <offer id="33065" available="true">
         <url>https://rublevka-road.ru/id33065</url>
-        <price>1034530000</price>
+        <price>1029145000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/84/1684154237837_4047.jpg</picture>
@@ -18154,7 +18154,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33066" available="true">
         <url>https://rublevka-road.ru/id33066</url>
-        <price>1034530000</price>
+        <price>1029145000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/84/1684155066784_9492.jpg</picture>
@@ -18286,7 +18286,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33086" available="true">
         <url>https://rublevka-road.ru/id33086</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31956-16227479080.jpg</picture>
@@ -18441,7 +18441,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33110" available="true">
         <url>https://rublevka-road.ru/id33110</url>
-        <price>268977800</price>
+        <price>267577700</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/85/1685444354452_3578.jpeg</picture>
@@ -18461,7 +18461,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33111" available="true">
         <url>https://rublevka-road.ru/id33111</url>
-        <price>695204160</price>
+        <price>691585440</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/85/1685444904637_1775.jpeg</picture>
@@ -18768,7 +18768,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33139" available="true">
         <url>https://rublevka-road.ru/id33139</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/85/1685726201965_5336.jpeg</picture>
@@ -18824,7 +18824,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33151" available="true">
         <url>https://rublevka-road.ru/id33151</url>
-        <price>331049600</price>
+        <price>329326400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/86/1686307079149_9700.jpg</picture>
@@ -19048,7 +19048,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33164" available="true">
         <url>https://rublevka-road.ru/id33164</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/86/1686914494973_1151.jpeg</picture>
@@ -19372,7 +19372,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33203" available="true">
         <url>https://rublevka-road.ru/id33203</url>
-        <price>82762400</price>
+        <price>82331600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/89/1689081688849_3513.jpeg</picture>
@@ -19453,7 +19453,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33215" available="true">
         <url>https://rublevka-road.ru/id33215</url>
-        <price>82762400</price>
+        <price>82331600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/90/1690213119199_1524.jpg</picture>
@@ -19507,7 +19507,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33218" available="true">
         <url>https://rublevka-road.ru/id33218</url>
-        <price>579336800</price>
+        <price>576321200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/90/1690312592272_2026.jpeg</picture>
@@ -19707,7 +19707,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33236" available="true">
         <url>https://rublevka-road.ru/id33236</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/91/1691935208442_6234.jpg</picture>
@@ -19892,7 +19892,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33253" available="true">
         <url>https://rublevka-road.ru/id33253</url>
-        <price>786242800</price>
+        <price>782150200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/92/1692531326776_5181.jpeg</picture>
@@ -19950,7 +19950,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33256" available="true">
         <url>https://rublevka-road.ru/id33256</url>
-        <price>120005480</price>
+        <price>119380820</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/92/1692729972158_9890.jpg</picture>
@@ -20010,7 +20010,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33262" available="true">
         <url>https://rublevka-road.ru/id33262</url>
-        <price>662099200</price>
+        <price>658652800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/93/1693218509266_4205.jpg</picture>
@@ -20036,7 +20036,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33263" available="true">
         <url>https://rublevka-road.ru/id33263</url>
-        <price>827624000</price>
+        <price>823316000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/93/1693220178316_1452.jpg</picture>
@@ -20171,7 +20171,7 @@ Liebherr, двери межкомнатные - массив,
       </offer>
       <offer id="33275" available="true">
         <url>https://rublevka-road.ru/id33275</url>
-        <price>86900520</price>
+        <price>86448180</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/16/1716996155753_9390.jpeg</picture>
@@ -20367,7 +20367,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33302" available="true">
         <url>https://rublevka-road.ru/id33302</url>
-        <price>595889280</price>
+        <price>592787520</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/95/1695747368783_1174.jpg</picture>
@@ -20391,7 +20391,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33305" available="true">
         <url>https://rublevka-road.ru/id33305</url>
-        <price>248287200</price>
+        <price>246994800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/95/1695905607913_4243.jpg</picture>
@@ -21037,7 +21037,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33361" available="true">
         <url>https://rublevka-road.ru/id33361</url>
-        <price>786242800</price>
+        <price>782150200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/00/1700839104884_2094.png</picture>
@@ -21645,7 +21645,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33396" available="true">
         <url>https://rublevka-road.ru/id33396</url>
-        <price>1282817200</price>
+        <price>1276139800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/03/1703513414721_3599.jpg</picture>
@@ -21743,7 +21743,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33412" available="true">
         <url>https://rublevka-road.ru/id33412</url>
-        <price>248287200</price>
+        <price>246994800</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/06/1706191983785_8587.jpg</picture>
@@ -21890,7 +21890,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33419" available="true">
         <url>https://rublevka-road.ru/id33419</url>
-        <price>1158673600</price>
+        <price>1152642400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/16/55/1655381319793_5923.jpg</picture>
@@ -22256,7 +22256,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33459" available="true">
         <url>https://rublevka-road.ru/id33459</url>
-        <price>227596600</price>
+        <price>226411900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/10/1710850982747_7494.jpg</picture>
@@ -22367,7 +22367,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33466" available="true">
         <url>https://rublevka-road.ru/id33466</url>
-        <price>165524800</price>
+        <price>164663200</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/11/1711451814596_507.jpg</picture>
@@ -22455,7 +22455,7 @@ WHITEBOX. Удобная планировка включает в себя 3
       </offer>
       <offer id="33478" available="true">
         <url>https://rublevka-road.ru/id33478</url>
-        <price>2069060000</price>
+        <price>2058290000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/13/1713885727619_4791.jpg</picture>
@@ -22903,7 +22903,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33503" available="true">
         <url>https://rublevka-road.ru/id33503</url>
-        <price>827624000</price>
+        <price>823316000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/16/1716461524514_3874.jpg</picture>
@@ -23047,7 +23047,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33510" available="true">
         <url>https://rublevka-road.ru/id33510</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/17/1717330046261_3341.jpg</picture>
@@ -23136,7 +23136,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33514" available="true">
         <url>https://rublevka-road.ru/id33514</url>
-        <price>351740200</price>
+        <price>349909300</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/17/1717330543374_8342.jpg</picture>
@@ -23196,7 +23196,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33517" available="true">
         <url>https://rublevka-road.ru/id33517</url>
-        <price>206906000</price>
+        <price>205829000</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/17/1717423095452_2324.jpg</picture>
@@ -23409,7 +23409,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33534" available="true">
         <url>https://rublevka-road.ru/id33534</url>
-        <price>910386400</price>
+        <price>905647600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/20/1720019367080_7471.jpeg</picture>
@@ -23434,7 +23434,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33535" available="true">
         <url>https://rublevka-road.ru/id33535</url>
-        <price>537955600</price>
+        <price>535155400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/20/1720094497359_8470.jpg</picture>
@@ -23462,7 +23462,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33537" available="true">
         <url>https://rublevka-road.ru/id33537</url>
-        <price>413812000</price>
+        <price>411658000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/20/1720181351885_85.jpg</picture>
@@ -23820,7 +23820,7 @@ Kуxня, гостиная, кaбинeт с балкoнoм,детcкая, 3 сп
       </offer>
       <offer id="33573" available="true">
         <url>https://rublevka-road.ru/id33573</url>
-        <price>902110160</price>
+        <price>897414440</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/32/1732107568167_6423.jpg</picture>
@@ -24043,7 +24043,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33586" available="true">
         <url>https://rublevka-road.ru/id33586</url>
-        <price>827624000</price>
+        <price>823316000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/30/1730454605634_4499.jpg</picture>
@@ -24169,7 +24169,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33590" available="true">
         <url>https://rublevka-road.ru/id33590</url>
-        <price>602573160</price>
+        <price>598485000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/28/1728921843469_2184.jpg</picture>
@@ -24253,7 +24253,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33594" available="true">
         <url>https://rublevka-road.ru/id33594</url>
-        <price>230079472</price>
+        <price>228881848</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/29/1729082022495_3897.jpg</picture>
@@ -24368,7 +24368,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33604" available="true">
         <url>https://rublevka-road.ru/id33604</url>
-        <price>264839680</price>
+        <price>263461120</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/29/1729861334122_2187.jpg</picture>
@@ -24837,7 +24837,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33634" available="true">
         <url>https://rublevka-road.ru/id33634</url>
-        <price>124143600</price>
+        <price>123497400</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <picture>https://rublevka-road.ru/file/image/id/31/id31101-15934269730.jpeg</picture>
@@ -24887,7 +24887,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33638" available="true">
         <url>https://rublevka-road.ru/id33638</url>
-        <price>455193200</price>
+        <price>452823800</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/32/1732101478199_2499.jpg</picture>
@@ -24927,7 +24927,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33639" available="true">
         <url>https://rublevka-road.ru/id33639</url>
-        <price>1142121120</price>
+        <price>1136176080</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/32/1732105606216_6188.jpg</picture>
@@ -25012,7 +25012,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33643" available="true">
         <url>https://rublevka-road.ru/id33643</url>
-        <price>248287200</price>
+        <price>246994800</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/e7/ca/e7cab040b74fd311b211b1873e7f8857.jpg</picture>
@@ -25171,7 +25171,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33661" available="true">
         <url>https://rublevka-road.ru/id33661</url>
-        <price>2193203600</price>
+        <price>2181787400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/34/1734083744339_9678.jpeg</picture>
@@ -25355,7 +25355,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33674" available="true">
         <url>https://rublevka-road.ru/id33674</url>
-        <price>537955600</price>
+        <price>535155400</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/36/1736933781295_5813.jpg</picture>
@@ -25400,7 +25400,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33676" available="true">
         <url>https://rublevka-road.ru/id33676</url>
-        <price>273115920</price>
+        <price>271694280</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/37/1737107305981_6919.jpg</picture>
@@ -25701,7 +25701,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33697" available="true">
         <url>https://rublevka-road.ru/id33697</url>
-        <price>35091258</price>
+        <price>34908598</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/39/1739366550617_6119.jpg</picture>
@@ -25732,7 +25732,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33698" available="true">
         <url>https://rublevka-road.ru/id33698</url>
-        <price>39941134</price>
+        <price>39733230</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/39/1739366550617_6119.jpg</picture>
@@ -26023,7 +26023,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33720" available="true">
         <url>https://rublevka-road.ru/id33720</url>
-        <price>463469440</price>
+        <price>461056960</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/44/1744643533153_8343.jpg</picture>
@@ -26059,7 +26059,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33721" available="true">
         <url>https://rublevka-road.ru/id33721</url>
-        <price>200089735</price>
+        <price>198732225</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/44/1744885386852_9338.png</picture>
@@ -26660,7 +26660,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33762" available="true">
         <url>https://rublevka-road.ru/id33762</url>
-        <price>289668400</price>
+        <price>288160600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/52/1752485532438_7809.jpg</picture>
@@ -26719,7 +26719,7 @@ Ha пеpвом этажe paсположены две спальни, гости�
       </offer>
       <offer id="33766" available="true">
         <url>https://rublevka-road.ru/id33766</url>
-        <price>496574400</price>
+        <price>493989600</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/52/1752758173105_1467.png</picture>
@@ -27180,7 +27180,7 @@ SPA-уровень:
       </offer>
       <offer id="33818" available="true">
         <url>https://rublevka-road.ru/id33818</url>
-        <price>1241436000</price>
+        <price>1234974000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/83/1783349414840_9777.jpg</picture>
@@ -27415,7 +27415,7 @@ SPA-уровень:
       </offer>
       <offer id="33901" available="true">
         <url>https://rublevka-road.ru/id33901</url>
-        <price>319009320</price>
+        <price>316845000</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <picture>https://rublevka-road.ru/file/image/17/91/1791794097549_7215.jpg</picture>
